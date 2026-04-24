@@ -1,0 +1,78 @@
+body {
+    font-family: 'Georgia', serif;
+    background: paleturquoise;
+
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+    animation: fadeIn 1s ease;
+}
+
+h1, h2 {
+    color: rgb(0, 110, 255);
+}
+
+p {
+    font-size: 18px;
+}
+
+a {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    background: palegreen;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+a:hover {
+    transform: scale(1.05);
+    background: beige;
+}
+
+/* STICKERS */
+.sticker {
+    width: 150px;
+    margin-bottom: 15px;
+
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+
+    animation: float 3s ease-in-out infinite;
+}
+
+/* animación flotante */
+@keyframes float {
+    0% { transform: translateY(0) rotate(-3deg); }
+    50% { transform: translateY(-10px) rotate(-3deg); }
+    100% { transform: translateY(0) rotate(-3deg); }
+}
+
+/* entrada suave */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
